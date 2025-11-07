@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Adult Menu - Top Chef</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+      }
+
+      header {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        color: white;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .restaurant-name {
+        font-size: 1.3rem;
+        font-style: italic;
+        color: #f39c12;
+        margin-top: 0.5rem;
+      }
+
+      nav {
+        background: rgba(0, 0, 0, 0.8);
+        padding: 1rem;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        margin: 0 0.3rem;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+        display: inline-block;
+      }
+
+      nav a:hover {
+        background: #f39c12;
+        transform: translateY(-2px);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .menu-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 2rem;
+        border-radius: 10px;
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .menu-header h2 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .menu-section {
+        margin: 2rem 0;
+      }
+
+      .menu-section h3 {
+        color: #764ba2;
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 0.5rem;
+      }
+
+      .menu-item {
+        background: #f8f9fa;
+        padding: 1.5rem;
+        margin: 1rem 0;
+        border-radius: 8px;
+        border-left: 5px solid #667eea;
+      }
+
+      .menu-item h4 {
+        color: #2c3e50;
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .menu-item p {
+        color: #555;
+        margin-bottom: 0.8rem;
+      }
+
+      .nutrition-info {
+        background: #e8f5e9;
+        padding: 1rem;
+        margin-top: 0.8rem;
+        border-radius: 5px;
+        border-left: 3px solid #4caf50;
+      }
+
+      .nutrition-info strong {
+        color: #2e7d32;
+      }
+
+      footer {
+        background: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 1.5rem;
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🍽️ Top Chef Restaurant 🍽️</h1>
+      <p class="restaurant-name">Farm-to-Table Fresh Kitchen</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="teen-menu.html">Teen Menu</a>
+      <a href="adult-menu.html">Adult Menu</a>
+      <a href="senior-menu.html">Senior Menu</a>
+      <a href="reflections.html">Reflections</a>
+    </nav>
+
+    <div class="container">
+      <div class="menu-header">
+        <h2>👔 Adult Menu (Ages 30-50)</h2>
+        <p>Heart-healthy balanced meals for disease prevention and weight maintenance</p>
+      </div>
+
+      <div class="menu-section">
+        <h3>Entrees</h3>
+
+        <div class="menu-item">
+          <h4>1. Heart-Healthy Herb-Crusted Cod</h4>
+          <p>Baked cod with herb crust, steamed broccoli, and brown rice pilaf</p>
+          <div class="nutrition-info">
+            <strong>Why for Adults:</strong> Lean protein without excess saturated fat supports heart health. Omega-3s reduce inflammation. Lower sodium helps maintain healthy blood pressure. Fiber from brown rice aids digestion and weight management.
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <h4>2. Mediterranean Veggie-Stuffed Chicken</h4>
+          <p>Chicken breast stuffed with spinach, feta, and sun-dried tomatoes, served with roasted vegetables</p>
+          <div class="nutrition-info">
+            <strong>Why for Adults:</strong> Balanced portions help maintain healthy weight. Antioxidants from vegetables combat aging. Moderate protein supports muscle maintenance without excess calories.
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-section">
+        <h3>Side</h3>
+        <div class="menu-item">
+          <h4>Mixed Green Salad with Olive Oil Dressing</h4>
+          <p>Fresh greens, cherry tomatoes, cucumbers, and walnuts with extra virgin olive oil and balsamic vinegar</p>
+          <div class="nutrition-info">
+            <strong>Why for Adults:</strong> Low in calories but high in nutrients. Healthy fats from olive oil and walnuts support brain health. Fiber promotes satiety and digestive health.
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-section">
+        <h3>Dessert</h3>
+        <div class="menu-item">
+          <h4>Dark Chocolate Almond Bites</h4>
+          <p>Small portions of dark chocolate (70% cacao) with roasted almonds</p>
+          <div class="nutrition-info">
+            <strong>Why for Adults:</strong> Antioxidants from dark chocolate support heart health. Portion control manages calorie intake. Almonds provide healthy fats and vitamin E for skin health.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2024 Top Chef Restaurant Project</p>
+    </footer>
+  </body>
+</html>

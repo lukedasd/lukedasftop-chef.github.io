@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Teen Menu - Top Chef</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+      }
+
+      header {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        color: white;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .restaurant-name {
+        font-size: 1.3rem;
+        font-style: italic;
+        color: #f39c12;
+        margin-top: 0.5rem;
+      }
+
+      nav {
+        background: rgba(0, 0, 0, 0.8);
+        padding: 1rem;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        margin: 0 0.3rem;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+        display: inline-block;
+      }
+
+      nav a:hover {
+        background: #f39c12;
+        transform: translateY(-2px);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 2rem;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .menu-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 2rem;
+        border-radius: 10px;
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .menu-header h2 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .menu-section {
+        margin: 2rem 0;
+      }
+
+      .menu-section h3 {
+        color: #764ba2;
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 0.5rem;
+      }
+
+      .menu-item {
+        background: #f8f9fa;
+        padding: 1.5rem;
+        margin: 1rem 0;
+        border-radius: 8px;
+        border-left: 5px solid #667eea;
+      }
+
+      .menu-item h4 {
+        color: #2c3e50;
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .menu-item p {
+        color: #555;
+        margin-bottom: 0.8rem;
+      }
+
+      .nutrition-info {
+        background: #e8f5e9;
+        padding: 1rem;
+        margin-top: 0.8rem;
+        border-radius: 5px;
+        border-left: 3px solid #4caf50;
+      }
+
+      .nutrition-info strong {
+        color: #2e7d32;
+      }
+
+      footer {
+        background: #2c3e50;
+        color: white;
+        text-align: center;
+        padding: 1.5rem;
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🍽️ Top Chef Restaurant 🍽️</h1>
+      <p class="restaurant-name">Farm-to-Table Fresh Kitchen</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="teen-menu.html">Teen Menu</a>
+      <a href="adult-menu.html">Adult Menu</a>
+      <a href="senior-menu.html">Senior Menu</a>
+      <a href="reflections.html">Reflections</a>
+    </nav>
+
+    <div class="container">
+      <div class="menu-header">
+        <h2>👥 Teen Menu (Ages 13-19)</h2>
+        <p>High-energy meals designed for growing bodies and active lifestyles</p>
+      </div>
+
+      <div class="menu-section">
+        <h3>Entrees</h3>
+
+        <div class="menu-item">
+          <h4>1. Power-Up Grilled Chicken Bowl</h4>
+          <p>Grilled chicken breast with quinoa, roasted sweet potatoes, avocado, and a citrus vinaigrette</p>
+          <div class="nutrition-info">
+            <strong>Why for Teens:</strong> High in protein for growth and muscle development. Iron from chicken supports increased blood volume during puberty. Complex carbs provide sustained energy for active lifestyles and school.
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <h4>2. Brain Boost Salmon Tacos</h4>
+          <p>Grilled salmon in whole wheat tortillas with cabbage slaw, Greek yogurt sauce, and fresh mango salsa</p>
+          <div class="nutrition-info">
+            <strong>Why for Teens:</strong> Omega-3 fatty acids support brain development and focus. Calcium from yogurt builds strong bones during peak bone-building years. Whole grains provide B vitamins for energy metabolism.
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-section">
+        <h3>Side</h3>
+        <div class="menu-item">
+          <h4>Rainbow Veggie Sticks with Hummus</h4>
+          <p>Colorful bell peppers, carrots, and cucumber with creamy chickpea hummus</p>
+          <div class="nutrition-info">
+            <strong>Why for Teens:</strong> Vitamin C supports immune health and skin. Fiber aids digestion. Protein from hummus helps with satiety and muscle repair.
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-section">
+        <h3>Dessert</h3>
+        <div class="menu-item">
+          <h4>Greek Yogurt Parfait</h4>
+          <p>Layers of Greek yogurt, fresh berries, granola, and a drizzle of honey</p>
+          <div class="nutrition-info">
+            <strong>Why for Teens:</strong> Calcium and protein for bone growth. Antioxidants from berries support overall health. Natural sugars provide energy without excessive refined sugar.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2024 Top Chef Restaurant Project</p>
+    </footer>
+  </body>
+</html>
